@@ -12,13 +12,13 @@ Password: _
 
 [root@archlinux ~]# ./wakatime_stat
 
-Wakatime Status (Last Update: 2026-12-06, 20:56:01)
+Wakatime Status (Last Update: 2026-12-07, 06:39:24)
 
 - time spent with wakatime:
             3,187 hrs 58 mins
 
 - coding time over the Last 7 Days：
-            35 hrs 40 mins
+            28 hrs 11 mins
 
 - top 3 languages:
 
