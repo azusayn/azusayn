@@ -12,17 +12,17 @@ Password: _
 
 [root@archlinux ~]# ./wakatime_stat
 
-Wakatime Status (Last Update: 2027-01-01, 20:14:05)
+Wakatime Status (Last Update: 2027-01-02, 05:58:46)
 
 - time spent with wakatime:
             3,320 hrs 25 mins
 
 - coding time over the Last 7 Days：
-            31 hrs 23 mins
+            28 hrs 12 mins
 
 - top 3 languages:
 
-            Go       |==================================| 1,325 hrs 51 mins
+            Go       |==================================| 1,325 hrs 52 mins
 
             C++      |==============| 556 hrs 50 mins
 
